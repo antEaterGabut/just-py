@@ -2,7 +2,7 @@
 node_module/
 dist/
 build/
-__pychache__/
+__pycache__/
 
 # Kredensial & environment
 .env
