@@ -1,0 +1,21 @@
+# Depedensi & Build
+node_module/
+dist/
+build/
+__pychache__/
+
+# Kredensial & environment
+.env
+env
+.idea
+.env.*
+env.*
+.idea.*
+! .env.example
+! .env.example
+! .idea.example
+
+# log & chache
+*.log
+.DS.Store
+Thumbs.db
